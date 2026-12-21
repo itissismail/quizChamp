@@ -1,0 +1,1 @@
+{"name":"Quiz Champ","short_name":"Quiz Champ","start_url":"./index.html","scope":"./","display":"standalone","orientation":"portrait","background_color":"#1f3fbf","theme_color":"#1f3fbf","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
